@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Adopt a Pet | PawMatch</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav>
+    <h2>🐾 PawMatch.</h2>
+    <a href="index.html">Home</a>
+    <a href="pets.html">Find Pets</a>
+    <a href="applications.html">My Applications</a>
+</nav>
+
+<div class="form-container">
+
+    <h1>Adoption Application ♡</h1>
+    <p>Give a little love. Change a life.</p>
+
+    <form id="adoptionForm">
+
+        <input type="text"
+               id="adoptionName"
+               placeholder="Full Name" required>
+
+        <input type="email"
+               id="adoptionEmail"
+               placeholder="Email Address" required>
+
+        <input type="number"
+               id="adoptionPetId"
+               placeholder="Pet ID" min="1" required>
+
+        <textarea id="adoptionReason"
+                  placeholder="Why would you like to adopt this pet?"
+                  rows="5" required></textarea>
+
+        <button class="btn" id="adoptionSubmit" type="submit">
+            Submit Application
+        </button>
+
+    </form>
+
+    <p id="adoptionMessage"></p>
+
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/adoption.js"></script>
+
+</body>
+</html>

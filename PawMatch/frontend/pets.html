@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Pets | PawMatch</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<nav>
+    <h2>🐾 PawMatch.</h2>
+    <div>
+        <a href="/">Home</a>
+        <a href="/pets.html">Find Pets</a>
+        <a href="/chatbot.html">AI Pet Match</a>
+        <a href="/login.html">Login</a>
+        <a class="btn" href="/signup.html">Join Us</a>
+    </div>
+</nav>
+
+<section class="container">
+
+    <div class="section-heading">
+        <span class="eyebrow">Find your companion</span>
+        <h1>Meet our lovely pets.</h1>
+        <p>Your new best friend might be right here.</p>
+        <p id="petCount"></p>
+    </div>
+
+    <div class="filters">
+        <button class="filter-btn active" data-type="">
+            All Pets
+        </button>
+
+        <button class="filter-btn" data-type="Cat">
+            🐱 Cats
+        </button>
+
+        <button class="filter-btn" data-type="Dog">
+            🐶 Dogs
+        </button>
+
+        <button class="filter-btn" data-type="Rabbit">
+            🐰 Rabbits
+        </button>
+
+        <button class="filter-btn" data-type="Bird">
+            🐦 Birds
+        </button>
+    </div>
+
+    <div class="pet-grid" id="petList">
+        <p class="message">Loading pets...</p>
+    </div>
+
+    <div class="pagination">
+        <button class="btn btn-outline" id="prevPage">
+            ← Previous
+        </button>
+
+        <span id="pageInfo">Page 1</span>
+
+        <button class="btn" id="nextPage">
+            Next →
+        </button>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 PawMatch | Made with love
+    <p>Demonstration listings</p>
+</footer>
+
+<script src="/js/api.js"></script>
+<script src="/js/app.js"></script>
+
+</body>
+</html>

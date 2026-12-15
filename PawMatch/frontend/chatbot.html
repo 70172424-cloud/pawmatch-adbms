@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawMatch AI Assistant</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="index.html">🐾 PawMatch</a>
+    <a href="index.html">Home</a>
+    <a href="pets.html">Find Pets</a>
+    <a href="applications.html">My Applications</a>
+</nav>
+
+<section class="ai-container">
+
+    <h1>🐾 PawMatch AI Assistant</h1>
+    <p>Find your perfect furry companion.</p>
+
+    <div id="chatMessages" class="chat-messages">
+        <div class="ai-message">
+            Hello! Tell me about your lifestyle,
+            and I will help you find a suitable pet.
+        </div>
+    </div>
+
+    <form id="chatForm" class="chat-form">
+        <input type="text" id="chatInput"
+            placeholder="Tell me about your lifestyle..."
+            required>
+
+        <button type="submit" id="chatSend">Send</button>
+    </form>
+
+</section>
+
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
